@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Pytest and Jupyter 排除测试缓存和Notebook自动保存的检查点
+.pytest_cache/
+.ipynb_checkpoints/
+
