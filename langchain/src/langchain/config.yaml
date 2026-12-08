@@ -1,0 +1,5 @@
+models:
+  default:
+    model: "deepseek-flash"
+    # 如果是适用的工厂函数，则需要加上供应商前缀"deepseek:"
+    base_url: "https://api.deepseek.com/v1"

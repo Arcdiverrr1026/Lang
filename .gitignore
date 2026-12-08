@@ -15,3 +15,5 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 
+# MinerU 解析输出
+/langchain/src/langchain/parsed_files/
